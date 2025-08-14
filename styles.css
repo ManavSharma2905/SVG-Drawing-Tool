@@ -1,0 +1,45 @@
+body {
+    font-family: Arial, sans-serif;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    min-height: 100vh;
+    margin: 0;
+    background-color: #f0f0f0;
+    padding: 20px;
+}
+
+.container {
+    text-align: center;
+    width: 90%;
+    max-width: 600px; /* Reduced the maximum width */
+}
+
+h1 {
+    font-size: 24px;
+}
+
+#drawingCanvas {
+    width: 100%;
+    height: auto;
+    aspect-ratio: 16 / 9; /* Changed the aspect ratio to 16:9 for a different size */
+    border: 1px solid black;
+    background-color: white;
+    cursor: crosshair;
+    margin-bottom: 10px;
+}
+
+#resetButton {
+    padding: 10px 20px;
+    font-size: 16px;
+    cursor: pointer;
+    border: 1px solid #ccc;
+    border-radius: 4px;
+    background-color: #fff;
+    transition: background-color 0.3s ease;
+}
+
+#resetButton:hover {
+    background-color: #e0e0e0;
+}
